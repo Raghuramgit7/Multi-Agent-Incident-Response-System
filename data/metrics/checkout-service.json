@@ -1,0 +1,11 @@
+{
+  "service": "checkout-service",
+  "samples": [
+    {"timestamp": "2026-06-08T09:00:00Z", "cpu_pct": 41.2, "mem_pct": 55.0, "latency_p99_ms": 180,  "error_rate": 0.001},
+    {"timestamp": "2026-06-08T09:01:00Z", "cpu_pct": 48.5, "mem_pct": 57.3, "latency_p99_ms": 210,  "error_rate": 0.002},
+    {"timestamp": "2026-06-08T09:02:00Z", "cpu_pct": 63.1, "mem_pct": 61.8, "latency_p99_ms": 2200, "error_rate": 0.05},
+    {"timestamp": "2026-06-08T09:03:00Z", "cpu_pct": 88.7, "mem_pct": 79.4, "latency_p99_ms": 3000, "error_rate": 0.42},
+    {"timestamp": "2026-06-08T09:04:00Z", "cpu_pct": 91.2, "mem_pct": 83.1, "latency_p99_ms": 3000, "error_rate": 0.39},
+    {"timestamp": "2026-06-08T09:05:00Z", "cpu_pct": 52.0, "mem_pct": 60.2, "latency_p99_ms": 240,  "error_rate": 0.004}
+  ]
+}

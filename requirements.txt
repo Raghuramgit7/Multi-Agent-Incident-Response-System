@@ -1,0 +1,22 @@
+# ---- Phase 1: tools ----
+python-dotenv==1.0.1        # loads .env into environment variables
+
+# ---- Phase 2: ReAct agent (LangGraph) ----
+langgraph==0.2.60
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-ollama==0.2.2     # talk to a local Ollama LLM (free, no API key)
+# langchain-openai==0.2.14  # uncomment if you later switch to OpenAI
+
+# ---- Phase 3: long-term memory (vector store) ----
+langchain-chroma==0.1.4
+chromadb==0.5.23
+
+# ---- Phase 4: evaluation ----
+langsmith==0.2.10
+
+# ---- Phase 5+: multi-agent orchestration ----
+crewai==0.86.0
+
+# ---- testing ----
+pytest==8.3.4

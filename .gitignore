@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets — never commit API keys
+.env
+
+# Vector store / local DBs
+*.sqlite3
+chroma_db/
+.langgraph_cache/
+
+# Runtime logs
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

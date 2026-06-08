@@ -1,0 +1,11 @@
+{
+  "service": "recommendation-service",
+  "samples": [
+    {"timestamp": "2026-06-08T11:10:00Z", "cpu_pct": 58.0, "mem_pct": 49.0, "latency_p99_ms": 150, "error_rate": 0.001},
+    {"timestamp": "2026-06-08T11:11:00Z", "cpu_pct": 72.4, "mem_pct": 51.2, "latency_p99_ms": 220, "error_rate": 0.002},
+    {"timestamp": "2026-06-08T11:12:00Z", "cpu_pct": 87.3, "mem_pct": 53.0, "latency_p99_ms": 900, "error_rate": 0.01},
+    {"timestamp": "2026-06-08T11:13:00Z", "cpu_pct": 92.1, "mem_pct": 54.5, "latency_p99_ms": 1100, "error_rate": 0.02},
+    {"timestamp": "2026-06-08T11:14:00Z", "cpu_pct": 90.6, "mem_pct": 55.1, "latency_p99_ms": 1050, "error_rate": 0.02},
+    {"timestamp": "2026-06-08T11:15:00Z", "cpu_pct": 88.9, "mem_pct": 55.8, "latency_p99_ms": 980, "error_rate": 0.015}
+  ]
+}
